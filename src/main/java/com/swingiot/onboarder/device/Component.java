@@ -15,5 +15,7 @@ public enum Component {
   FAN_COIL,
   TEMP_SENSOR,
   DAYLIGHT,
-  CLASSIT
+  CLASSIT,
+  TERMOIT,
+  AIR_QUALITY
 }
